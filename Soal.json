@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Apa ibukota Indonesia?",
+    "options": ["Jakarta", "Bandung", "Surabaya", "Yogyakarta"],
+    "answer": "Jakarta"
+  },
+  {
+    "question": "Berapa jumlah provinsi di Indonesia?",
+    "options": ["34", "33", "35", "36"],
+    "answer": "34"
+  },
+  {
+    "question": "Bahasa resmi Indonesia adalah?",
+    "options": ["Sunda", "Melayu", "Indonesia", "Jawa"],
+    "answer": "Indonesia"
+  },
+  {
+    "question": "Gunung tertinggi di Indonesia adalah?",
+    "options": ["Semeru", "Rinjani", "Puncak Jaya", "Kerinci"],
+    "answer": "Puncak Jaya"
+  },
+  {
+    "question": "Sungai terpanjang di Indonesia?",
+    "options": ["Kapuas", "Mahakam", "Barito", "Citarum"],
+    "answer": "Kapuas"
+  },
+  {
+    "question": "Pulau terbesar di Indonesia?",
+    "options": ["Sumatra", "Kalimantan", "Sulawesi", "Jawa"],
+    "answer": "Kalimantan"
+  },
+  {
+    "question": "Presiden pertama Indonesia adalah?",
+    "options": ["Sukarno", "Suharto", "Jokowi", "Habibie"],
+    "answer": "Sukarno"
+  },
+  {
+    "question": "Lambang negara Indonesia?",
+    "options": ["Garuda Pancasila", "Merpati Perdamaian", "Bhinneka", "Singha"],
+    "answer": "Garuda Pancasila"
+  },
+  {
+    "question": "Hari kemerdekaan Indonesia?",
+    "options": ["17 Agustus 1945", "1 Juni 1945", "20 Mei 1945", "10 November 1945"],
+    "answer": "17 Agustus 1945"
+  },
+  {
+    "question": "Bendera Indonesia berwarna?",
+    "options": ["Merah-Putih", "Merah-Kuning", "Biru-Putih", "Hijau-Merah"],
+    "answer": "Merah-Putih"
+  },
+  {
+    "question": "Siapa penemu lampu pijar?",
+    "options": ["Thomas Edison", "Alexander Graham Bell", "Nikola Tesla", "Albert Einstein"],
+    "answer": "Thomas Edison"
+  },
+  {
+    "question": "Planet terdekat ke Matahari?",
+    "options": ["Merkurius", "Venus", "Bumi", "Mars"],
+    "answer": "Merkurius"
+  },
+  {
+    "question": "Air mendidih pada suhu?",
+    "options": ["100°C", "90°C", "80°C", "70°C"],
+    "answer": "100°C"
+  },
+  {
+    "question": "Ibukota Jepang?",
+    "options": ["Tokyo", "Kyoto", "Osaka", "Hiroshima"],
+    "answer": "Tokyo"
+  },
+  {
+    "question": "Bahasa resmi PBB?",
+    "options": ["6 bahasa", "5 bahasa", "4 bahasa", "3 bahasa"],
+    "answer": "6 bahasa"
+  },
+  {
+    "question": "Benua terluas di dunia?",
+    "options": ["Asia", "Afrika", "Eropa", "Amerika"],
+    "answer": "Asia"
+  },
+  {
+    "question": "Binatang tercepat di darat?",
+    "options": ["Cheetah", "Singah", "Kuda", "Serigala"],
+    "answer": "Cheetah"
+  },
+  {
+    "question": "Suhu tubuh normal manusia?",
+    "options": ["37°C", "36°C", "35°C", "38°C"],
+    "answer": "37°C"
+  },
+  {
+    "question": "Planet merah dikenal sebagai?",
+    "options": ["Mars", "Venus", "Jupiter", "Saturnus"],
+    "answer": "Mars"
+  },
+  {
+    "question": "Bintang terdekat ke Bumi selain Matahari?",
+    "options": ["Proxima Centauri", "Sirius", "Polaris", "Betelgeuse"],
+    "answer": "Proxima Centauri"
+  }
+]

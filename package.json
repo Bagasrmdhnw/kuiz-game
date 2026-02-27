@@ -1,0 +1,14 @@
+{
+  "name": "kuiz-game",
+  "version": "1.0.0",
+  "description": "Game kuiz sederhana berbasis web dengan Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "live-server --port=3000"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "author": "Ari",
+  "license": "MIT"
+}
